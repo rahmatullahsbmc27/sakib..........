@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-trade-bg: #0B0E11;
+  --color-trade-secondary: #1E2329;
+  --color-trade-strip: #14191F;
+  --color-trade-border: #1F2630;
+  --color-trade-green: #00C076;
+  --color-trade-red: #CF304A;
+  --color-trade-blue: #229ED9;
+  --color-text-primary: #EAECEF;
+  --color-text-muted: #707A8A;
+  --color-gold: #F0B90B;
+}
+
+.glass {
+  background: rgba(30, 35, 41, 0.7);
+  backdrop-filter: blur(120px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-nav {
+  background: rgba(11, 14, 17, 0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-trade-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+@layer base {
+  * {
+    @apply border-trade-border;
+  }
+}
+
+.bg-hero-radial {
+  background: radial-gradient(circle at center, #1E2329 0%, #0B0E11 100%);
+}
